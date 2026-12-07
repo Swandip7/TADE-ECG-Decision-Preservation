@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "TADE: Task-Aware Denoising of 12-Lead ECGs for Decision Preservation"
+authors:
+  - family-names: Singha
+    given-names: Swandip
+    orcid: "https://orcid.org/0009-0007-8150-4102"
+  - family-names: Dhar
+    given-names: Pranta
+    orcid: "https://orcid.org/0009-0002-0943-6911"
+  - family-names: Irfan
+    given-names: Afif Hossain
+    orcid: "https://orcid.org/0009-0000-2034-4028"
+license: MIT
+preferred-citation:
+  type: article
+  title: "TADE: Task-Aware Denoising of 12-Lead ECGs for Decision Preservation"
+  authors:
+    - family-names: Singha
+      given-names: Swandip
+    - family-names: Dhar
+      given-names: Pranta
+    - family-names: Irfan
+      given-names: Afif Hossain
+  journal: "IEEE Journal of Biomedical and Health Informatics"
+  year: 2026
+  notes: "Submitted"

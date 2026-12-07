@@ -1,0 +1,15 @@
+# Tested on Kaggle: Python 3.13, PyTorch 2.11.0 (CUDA 13.0), NVIDIA Tesla T4 16 GB
+torch
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+tqdm
+joblib
+PyYAML
+wfdb
+PyWavelets
+neurokit2
+ipython
+jupyter
