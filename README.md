@@ -39,9 +39,6 @@ TADE-ECG/
 │   ├── 02_tade_main.ipynb                 # classifiers, teacher, λ search, A0 + TADE × 5 seeds, test grid, hypothesis tests
 │   ├── 03_tade_stage1_ablation_ludb.ipynb # loss-term ablation (18 runs) + LUDB morphology   (STAGE = 1)
 │   └── 04_tade_stage2_loo_external.ipynb  # leave-one-noise-out (18 runs) + external test  (STAGE = 2)
-├── scripts/
-│   ├── make_fig4_conditions.py            # Fig. 4 from the logged values (no data needed)
-│   └── make_fig4_from_table.py            # Fig. 4 from tade_ml/results/tables (after running the notebooks)
 ├── requirements.txt
 ├── CITATION.cff
 └── LICENSE
@@ -118,12 +115,6 @@ in `tade_ml/results/tables/`.
 | LUDB morphology (Sec. IV-G) | `T15_ludb_median_by_lead.csv`, `T15_ludb_tests_TADE_vs_A0.csv` | 03, Step 23 |
 | Fig. 4 (noise conditions) | `results/figures/fig3_conditions.pdf` | 03/04, Step 25 (printed there as "Fig. 3"), or `scripts/` |
  
-Fig. 4 can be rebuilt in two ways:
- 
-```bash
-python scripts/make_fig4_conditions.py   # uses the experimental values logged by the notebooks (embedded in the script)
-python scripts/make_fig4_from_table.py   # reads T9_T11_T14_test_grid_diagnostic.csv; edit OUT at the top if needed
-```
  
 ## Protocol safeguards
  
